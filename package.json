@@ -33,7 +33,7 @@
     "happy-dom": "^21.0.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.0.0",
-    "oxfmt": "^0.80.0",
+    "oxfmt": "^0.81.0",
     "oxlint": "^1.60.0",
     "sass-embedded": "^1.97.3",
     "svelte": "^5.20.0",
