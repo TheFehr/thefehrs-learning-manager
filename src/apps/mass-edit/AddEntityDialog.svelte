@@ -211,7 +211,7 @@
 
 <style lang="scss">
   .add-entity-dialog {
-    background: var(--t5e-background, #f0f0e0);
+    background: rgba(127, 127, 127, 0.1);
     border: 1px solid var(--t5e-faint-color, #ccc);
     border-radius: 4px;
     padding: 0.75rem;

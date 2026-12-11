@@ -5,6 +5,7 @@ import {
   pinnedPackages,
   snapshot,
   activateBlankScene,
+  useDarkTheme,
 } from "./utils";
 
 const moduleId = "thefehrs-learning-manager";
@@ -56,13 +57,8 @@ useBaseWorld(test, {
 
 test("Group Learning tab renders in a dark sheet", async ({ page, deprecationTracker }) => {
   deprecationTracker.registerIgnore("Deprecated since Version DnD5e");
+  await useDarkTheme(page);
   await page.evaluate(async () => {
-    const settings = (game as any).settings;
-    const ui = settings.get("core", "uiConfig");
-    await settings.set("core", "uiConfig", {
-      ...(ui.toObject?.() ?? ui),
-      colorScheme: { applications: "dark", interface: "dark" },
-    });
     await (game as any).actors.getName("Party").sheet.render(true);
   });
   const sheet = page.locator(".application").filter({ hasText: "Group Learning" }).first();
