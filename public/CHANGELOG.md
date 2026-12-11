@@ -1,5 +1,11 @@
 # Changelog
 
+## 8.3.1
+
+### Bug Fixes
+
+- readable text in the Group Learning tab on dark sheets
+
 ## 8.3.0
 
 ### New Features
