@@ -370,7 +370,7 @@ export class LearningManager {
         title: "Group Learning",
         iconClass: "fa-solid fa-book-open-cover",
         tabId: "thefehrs-party-tab",
-        html: '<div class="downtime-engine-svelte-root tidy5e-sheet tidy-sheet-body tab-content" style="height: 100%; display: flex; flex-direction: column;"></div>',
+        html: '<div class="downtime-engine-svelte-root tidy-sheet-body tab-content" style="height: 100%; display: flex; flex-direction: column;"></div>',
         onRender: (params: OnRenderTabParams) => {
           this.renderSvelte(
             params,
