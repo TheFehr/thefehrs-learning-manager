@@ -150,4 +150,8 @@
       }
     }
   }
+
+  :global(.theme-dark) .training-resolution .methods .method .warning {
+    color: #d9ae5f;
+  }
 </style>

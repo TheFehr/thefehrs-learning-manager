@@ -326,3 +326,14 @@ export async function ensureEditMode(partyTab: any) {
     await expect(unlockIcon).toBeVisible({ timeout: 5000 });
   }).toPass({ intervals: [1000], timeout: 40000 });
 }
+
+export async function useDarkTheme(page: Page) {
+  await page.evaluate(async () => {
+    const settings = (game as any).settings;
+    const ui = settings.get("core", "uiConfig");
+    await settings.set("core", "uiConfig", {
+      ...(ui.toObject?.() ?? ui),
+      colorScheme: { applications: "dark", interface: "dark" },
+    });
+  });
+}
