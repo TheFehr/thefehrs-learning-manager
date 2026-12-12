@@ -1,5 +1,11 @@
 # Changelog
 
+## 8.3.2
+
+### Bug Fixes
+
+- dark-theme colors in the add-entry panel and training dialog
+
 ## 8.3.1
 
 ### Bug Fixes
